@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3f3f3;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.movie-detail-page {
+  width: 1000px;
+  margin: 16px auto;
+  background-color: #f3f3f3;
+}
+
+.movie-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.movie-left {
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.movie-poster-box {
+  width: 100%;
+  height: 250px;
+  background-color: #d9d9d9;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.movie-poster-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px 0;
+  background-color: #1f1b20;
+  color: #f5d67a;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  opacity: 0.9;
+}
+
+.movie-right {
+  flex: 1;
+  min-height: 250px;
+}
+
+.movie-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#movie-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  min-height: 34px;
+}
+
+.movie-share {
+  display: flex;
+  gap: 6px;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.facebook {
+  width: 28px;
+  height: 28px;
+  background-color: #3b5998;
+}
+
+.url {
+  width: 38px;
+  height: 28px;
+  background-color: #888;
+}
+
+.movie-rating-row,
+.movie-info-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.label {
+  font-weight: 700;
+  color: #111;
+  min-width: 120px;
+}
+
+.label-inline {
+  margin-left: 18px;
+}
+
+.stars {
+  color: #444;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.score {
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.movie-summary {
+  margin-top: 42px;
+}
+
+.movie-summary h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+#movie-summary-text {
+  font-size: 15px;
+  line-height: 1.8;
+  min-height: 90px;
+}

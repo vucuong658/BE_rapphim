@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết phim</title>
+    <link rel="stylesheet" href="../css/ChiTietPhim.css" />
+</head>
+<body>
+<div class="movie-detail-page">
+    <div class="movie-top">
+        <div class="movie-left">
+            <div class="movie-poster-box">
+                <img id="movie-poster" src="" alt="Poster phim" />
+            </div>
+            <button class="book-btn">Đặt vé</button>
+        </div>
+
+        <div class="movie-right">
+            <div class="movie-header">
+                <h1 id="movie-title"></h1>
+                <div class="movie-share">
+                    <a href="#" class="share-btn facebook">f</a>
+                    <a href="#" class="share-btn url">URL</a>
+                </div>
+            </div>
+
+
+
+            <div class="movie-info-row">
+                <span class="label">Xếp hạng</span>
+                <span id="movie-age"></span>
+                <span class="label label-inline">Ngày phát hành</span>
+                <span id="movie-release"></span>
+            </div>
+
+            <div class="movie-info-row">
+                <span class="label">Thông tin cơ bản</span>
+                <span id="movie-basic"></span>
+            </div>
+
+            <div class="movie-info-row">
+                <span class="label">Thể loại</span>
+                <span id="movie-format"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="movie-summary">
+        <h2>Tóm tắt</h2>
+        <p id="movie-summary-text"></p>
+    </div>
+</div>
+
+<script src="/js/ChiTietPhim.js"></script>
+</body>
+</html>
